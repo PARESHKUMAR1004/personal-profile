@@ -2,18 +2,17 @@ export const portfolio = {
   name: "PARESH KUMAR PAGAL",
   role: "HUMAN",
   about:
-    "I build scalable full-stack applications using MongoDB, Express, React, and Node.js.",
-  skills: ["React", "TypeScript", "Node.js", "MongoDB", "Express"],
+    "AT: Khangara, PO: Sohada, BLOCK/VIA/PS: Dhamanagar, DIST: Bhadrak, PIN: 756117, Odisha, MOB: 7749959619",
+  skills: ["Don't have any"],
   projects: [
     {
       title: "Portfolio Website",
-      description: "Personal portfolio built using React and TypeScript",
+      description: "My Digital footprint",
       link: "#",
     },
   ],
   contact: {
     email: "pareshkumar742@gmail.com",
-    github: "https://github.com/PARESHKUMAR1004",
-    linkedin: "https://linkedin.com/in/yourprofile",
-  },
+    github: "https://github.com/PARESHKUMAR1004"   
+  }
 };

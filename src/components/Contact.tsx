@@ -11,12 +11,7 @@ export default function Contact() {
           {portfolio.contact.github}
         </a>
       </p>
-      <p>
-        LinkedIn:{" "}
-        <a href={portfolio.contact.linkedin} target="_blank">
-          {portfolio.contact.linkedin}
-        </a>
-      </p>
+      
     </section>
   );
 }
