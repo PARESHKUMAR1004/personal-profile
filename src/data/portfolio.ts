@@ -13,7 +13,7 @@ export const portfolio = {
   ],
   contact: {
     email: "pareshkumar742@gmail.com",
-    github: "https://github.com/yourusername",
+    github: "https://github.com/PARESHKUMAR1004",
     linkedin: "https://linkedin.com/in/yourprofile",
   },
 };
